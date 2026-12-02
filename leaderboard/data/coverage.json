@@ -1,152 +1,152 @@
 {
-  "last_updated": "2026-06-22",
-  "total_models": 2455,
-  "total_results": 2763,
-  "total_papers_reviewed": 2087,
+  "last_updated": "2026-12-02",
+  "total_models": 2460,
+  "total_results": 2768,
+  "total_papers_reviewed": 2084,
   "benchmarks": {
     "calvin": {
       "display_name": "CALVIN",
       "arxiv_id": "2112.03227",
-      "citing_papers": 618,
-      "arxiv_citing_papers": 527,
+      "citing_papers": 996,
+      "arxiv_citing_papers": 847,
       "leaderboard_entries": 407,
-      "papers_reviewed": 450
+      "papers_reviewed": 455
     },
     "kinetix": {
       "display_name": "Kinetix",
       "arxiv_id": "2506.07339",
-      "citing_papers": 135,
-      "arxiv_citing_papers": 127,
+      "citing_papers": 486,
+      "arxiv_citing_papers": 446,
       "leaderboard_entries": 11,
-      "papers_reviewed": 125
+      "papers_reviewed": 128
     },
     "libero": {
       "display_name": "LIBERO",
       "arxiv_id": "2306.03310",
-      "citing_papers": 1020,
-      "arxiv_citing_papers": 952,
+      "citing_papers": 2581,
+      "arxiv_citing_papers": 2342,
       "leaderboard_entries": 1059,
-      "papers_reviewed": 916
+      "papers_reviewed": 926
     },
     "libero_mem": {
       "display_name": "LIBERO-Mem",
       "arxiv_id": "2511.11478",
-      "citing_papers": 13,
-      "arxiv_citing_papers": 13,
+      "citing_papers": 56,
+      "arxiv_citing_papers": 54,
       "leaderboard_entries": 4,
-      "papers_reviewed": 13
+      "papers_reviewed": 12
     },
     "libero_plus": {
       "display_name": "LIBERO-Plus",
       "arxiv_id": "2510.13626",
-      "citing_papers": 121,
-      "arxiv_citing_papers": 121,
+      "citing_papers": 481,
+      "arxiv_citing_papers": 462,
       "leaderboard_entries": 115,
-      "papers_reviewed": 119
+      "papers_reviewed": 122
     },
     "libero_pro": {
       "display_name": "LIBERO-Pro",
       "arxiv_id": "2510.03827",
-      "citing_papers": 61,
-      "arxiv_citing_papers": 61,
+      "citing_papers": 347,
+      "arxiv_citing_papers": 332,
       "leaderboard_entries": 21,
-      "papers_reviewed": 58
+      "papers_reviewed": 64
     },
     "maniskill2": {
       "display_name": "ManiSkill2",
       "arxiv_id": "2302.04659",
-      "citing_papers": 350,
-      "arxiv_citing_papers": 311,
+      "citing_papers": 513,
+      "arxiv_citing_papers": 443,
       "leaderboard_entries": 42,
-      "papers_reviewed": 277
+      "papers_reviewed": 278
     },
     "mikasa": {
       "display_name": "MIKASA-Robo",
       "arxiv_id": "2502.10550",
-      "citing_papers": 22,
-      "arxiv_citing_papers": 20,
+      "citing_papers": 71,
+      "arxiv_citing_papers": 69,
       "leaderboard_entries": 15,
-      "papers_reviewed": 19
+      "papers_reviewed": 21
     },
     "rlbench": {
       "display_name": "RLBench",
       "arxiv_id": "1909.12271",
-      "citing_papers": 921,
-      "arxiv_citing_papers": 710,
+      "citing_papers": 1272,
+      "arxiv_citing_papers": 980,
       "leaderboard_entries": 152,
-      "papers_reviewed": 521
+      "papers_reviewed": 523
     },
     "roboarena": {
       "display_name": "RoboArena",
       "arxiv_id": "2506.18123",
-      "citing_papers": 54,
-      "arxiv_citing_papers": 51,
-      "leaderboard_entries": 19,
+      "citing_papers": 125,
+      "arxiv_citing_papers": 115,
+      "leaderboard_entries": 24,
       "papers_reviewed": 49
     },
     "robocasa": {
       "display_name": "RoboCasa",
       "arxiv_id": "2406.02523",
-      "citing_papers": 362,
-      "arxiv_citing_papers": 328,
+      "citing_papers": 729,
+      "arxiv_citing_papers": 655,
       "leaderboard_entries": 179,
-      "papers_reviewed": 311
+      "papers_reviewed": 313
     },
     "robocerebra": {
       "display_name": "RoboCerebra",
       "arxiv_id": "2506.06677",
-      "citing_papers": 22,
-      "arxiv_citing_papers": 22,
+      "citing_papers": 60,
+      "arxiv_citing_papers": 57,
       "leaderboard_entries": 10,
-      "papers_reviewed": 20
+      "papers_reviewed": 21
     },
     "robochallenge": {
       "display_name": "RoboChallenge",
       "arxiv_id": "2510.17950",
-      "citing_papers": 17,
-      "arxiv_citing_papers": 18,
+      "citing_papers": 50,
+      "arxiv_citing_papers": 48,
       "leaderboard_entries": 22,
-      "papers_reviewed": 16
+      "papers_reviewed": 17
     },
     "robomme": {
       "display_name": "RoboMME",
       "arxiv_id": "2603.04639",
-      "citing_papers": 9,
-      "arxiv_citing_papers": 10,
+      "citing_papers": 110,
+      "arxiv_citing_papers": 108,
       "leaderboard_entries": 22,
       "papers_reviewed": 9
     },
     "robotwin_v1": {
       "display_name": "RoboTwin 1.0",
       "arxiv_id": "2409.02920",
-      "citing_papers": 89,
-      "arxiv_citing_papers": 81,
+      "citing_papers": 111,
+      "arxiv_citing_papers": 96,
       "leaderboard_entries": 37,
-      "papers_reviewed": 73
+      "papers_reviewed": 72
     },
     "robotwin_v2": {
       "display_name": "RoboTwin 2.0",
       "arxiv_id": "2506.18088",
-      "citing_papers": 270,
-      "arxiv_citing_papers": 264,
+      "citing_papers": 906,
+      "arxiv_citing_papers": 852,
       "leaderboard_entries": 232,
-      "papers_reviewed": 250
+      "papers_reviewed": 254
     },
     "simpler_env": {
       "display_name": "SimplerEnv",
       "arxiv_id": "2405.05941",
-      "citing_papers": 414,
-      "arxiv_citing_papers": 390,
+      "citing_papers": 736,
+      "arxiv_citing_papers": 676,
       "leaderboard_entries": 389,
-      "papers_reviewed": 363
+      "papers_reviewed": 371
     },
     "vlabench": {
       "display_name": "VLABench",
       "arxiv_id": "2412.18194",
-      "citing_papers": 134,
-      "arxiv_citing_papers": 123,
+      "citing_papers": 307,
+      "arxiv_citing_papers": 268,
       "leaderboard_entries": 27,
-      "papers_reviewed": 116
+      "papers_reviewed": 115
     }
   }
 }
